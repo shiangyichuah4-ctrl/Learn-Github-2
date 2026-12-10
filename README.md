@@ -6,4 +6,4 @@
 在支线2：做了改动
 在主线上做了冲突
 在支线3做了冲突
-mistake 3
+mistake 3 removed 
