@@ -1,0 +1,11 @@
+# Junk and log files
+*.log
+
+# Private files - never upload
+secret.txt
+.env
+*.key
+
+# Big files
+*.mp4
+*.zip
